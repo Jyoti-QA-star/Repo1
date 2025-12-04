@@ -8,6 +8,7 @@ public abstract class Abstract1 {
 		 System.out.println(a+b);
 		 System.out.println("add to repo");
 		 System.out.println(a-b);
+		 System.out.println("git1");
 	 }
 
 }
