@@ -12,6 +12,7 @@ public class Abstraction2 extends Abstract1 {
 	
 	void eat() {
 		System.out.println("Eating");
+		System.out.println("Reading");
 	}
 
 }
